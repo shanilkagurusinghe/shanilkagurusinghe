@@ -51,7 +51,7 @@
 
 **Cloud, Auth & App Distribution**
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="42" height="42" alt="AWS" title="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="42" height="42" alt="AWS" title="AWS" />
   <img src="https://cdn.simpleicons.org/keycloak/008AAA" width="42" height="42" alt="Keycloak" title="Keycloak" />
   <img src="https://cdn.simpleicons.org/appstore/0D96F6" width="42" height="42" alt="App Store" title="Apple App Store" />
   <img src="https://cdn.simpleicons.org/googleplay/3DDC84" width="42" height="42" alt="Google Play" title="Google Play Store" />
