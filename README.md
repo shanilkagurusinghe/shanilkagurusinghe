@@ -5,15 +5,7 @@
 ### Full-Stack & Mobile Application Developer
 *Building scalable backend microservices, modern web apps, and production mobile applications from code to store launch.*
 
-<p>
-  <a href="https://www.linkedin.com/in/shanilka-madushan-a33663290" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" title="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:gasmshanilka@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email: gasmshanilka@gmail.com" title="gasmshanilka@gmail.com" />
-  </a>
-</p>
+📧 [gasmshanilka@gmail.com](mailto:gasmshanilka@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/shanilka-madushan-a33663290)
 
 </div>
 
